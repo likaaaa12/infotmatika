@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biografi Singkat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f0f0f0;
+        }
+        .biografi {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="biografi">
+        <h1>Biografi Singkat</h1>
+        <p><strong>Nama:</strong> Budi Santoso</p>
+        <p><strong>Tanggal Lahir:</strong> 12 Mei 1990</p>
+        <p><strong>Tempat Lahir:</strong> Yogyakarta, Indonesia</p>
+        <p><strong>Profesi:</strong> Dosen dan Penulis</p>
+        <p>Budi Santoso adalah seorang dosen di Universitas Gadjah Mada dan telah menulis berbagai buku tentang teknologi dan pendidikan. Ia lulus dari jurusan Teknik Informatika dan aktif dalam berbagai kegiatan sosial dan akademik.</p>
+    </div>
+</body>
+</html>
